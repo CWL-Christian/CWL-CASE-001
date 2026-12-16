@@ -1,6 +1,6 @@
 # Technical architecture
 
-![Conceptual cinema network: central Show Library and seven peer auditoriums share a theater network with the replacement Show Store, which connects functionally to the playback, projection, audio and automation equipment in the affected auditorium](../diagrams/conceptual-topology.svg)
+![Conceptual cinema network: central Show Library and seven peer auditoriums share a theater network with the replacement Show Store, which connects functionally to the playback, projection, audio and automation equipment in the affected auditorium](../diagrams/network-marquee-topology.svg)
 
 This is a conceptual diagram of service dependencies, not a wiring map or verified physical topology. The external drive was a temporary content source. The central library was the normal source for content transfer into internal storage. Theater-side communication and auditorium-side device integration were separate recovery goals.
 

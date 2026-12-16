@@ -1,4 +1,4 @@
-![CWL-CASE-001: Digital Cinema Infrastructure Recovery, June 8, 2024](assets/cwl-case-001-banner.svg)
+![CWL-CASE-001: Digital Cinema Infrastructure Recovery, June 8, 2024](assets/network-marquee-banner.svg)
 
 # Digital Cinema Infrastructure Recovery
 
@@ -20,7 +20,7 @@ The outage followed a reported storm-related interruption. The exact cause was n
 - [Lessons learned](docs/lessons-learned.md): how I would improve readiness and verify a future recovery.
 - [Evidence register](docs/evidence-register.md): what the evidence supports and what is withheld.
 
-![Five recovery stages: replace hardware, maintain screenings manually, rejoin the network, recover content and rebuild the playlist, then restore automation](diagrams/recovery-workflow.svg)
+![Five recovery stages: replace hardware, maintain screenings manually, rejoin the network, recover content and rebuild the playlist, then restore automation](diagrams/network-marquee-workflow.svg)
 
 ## Website integration
 
