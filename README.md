@@ -1,2 +1,31 @@
-# CWL-CASE-001
-Digital cinema infrastructure recovery: same-day hardware, network, content, and automation restoration.
+![CWL-CASE-001: Digital Cinema Infrastructure Recovery, June 8, 2024](assets/cwl-case-001-banner.svg)
+
+# Digital Cinema Infrastructure Recovery
+
+**CWL-CASE-001 · Christian Wood · June 8, 2024**
+
+| Environment | Role | Outcome |
+| --- | --- | --- |
+| Eight-auditorium commercial cinema | General Manager and on-site technical recovery lead | 3 of 3 screenings in the affected auditorium maintained; normal automation restored the same day |
+
+When the Dolby DSS100 Show Store serving one auditorium failed before opening, the projector technician helped me identify a compatible spare and later supplied the site-specific network settings. I handled the rack swap and on-site configuration. I kept the first two screenings on schedule by playing from the feature's distribution drive and operating the auditorium cues manually. By the evening screening, content was back on internal storage, the playlist had been rebuilt, and normal automation was working again.
+
+The outage followed a reported storm-related interruption. The exact cause was not established. Screening times and outcomes are from my firsthand account; a private photo timestamp independently anchors configuration activity at 4:34 PM local time.
+
+## Read the case study
+
+- [Incident report](docs/incident-report.md): the failure, recovery decisions, and outcome.
+- [Recovery timeline](docs/recovery-timeline.md): what happened when, and how each milestone is supported.
+- [Technical architecture](docs/technical-architecture.md) and [equipment inventory](docs/equipment-inventory.md): functional relationships and equipment roles.
+- [Lessons learned](docs/lessons-learned.md): how I would improve readiness and verify a future recovery.
+- [Evidence register](docs/evidence-register.md): what the evidence supports and what is withheld.
+
+![Five recovery stages: replace hardware, maintain screenings manually, rejoin the network, recover content and rebuild the playlist, then restore automation](diagrams/recovery-workflow.svg)
+
+## Website integration
+
+[metadata.json](metadata.json) is the machine-readable summary. GitHub is the canonical source. A future site build can read the approved metadata, Markdown, and relative assets from a reviewed commit or tag. Only publication-approved revisions should feed the public site; nothing in this repository deploys a site automatically.
+
+CWL-CASE-001 is a Christian Wood Labs portfolio identifier, not an employer incident number. This independent case study is not sponsored or endorsed by the cinema.
+
+*Christian Wood Labs · Build. Learn. Repurpose. Preserve.*

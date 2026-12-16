@@ -1,0 +1,30 @@
+{
+  "id": "CWL-CASE-001",
+  "title": "Digital Cinema Infrastructure Recovery",
+  "slug": "digital-cinema-infrastructure-recovery",
+  "category": "Professional Case Study",
+  "incident_date": "2024-06-08",
+  "documented_date": "2026-12-16",
+  "author": "Christian Wood",
+  "organization": "Christian Wood Labs",
+  "status": "completed",
+  "classification": "sanitized",
+  "featured": true,
+  "summary": "Same-day recovery of commercial digital cinema infrastructure following a production server failure, maintaining all scheduled screenings through phased hardware, network, content and automation restoration.",
+  "technologies": [
+    "Dolby Digital Cinema",
+    "IPv4",
+    "Ethernet",
+    "NTP",
+    "Server Hardware",
+    "Operational Technology",
+    "Automation"
+  ],
+  "outcomes": {
+    "missed_screenings": 0,
+    "screenings_maintained": 3,
+    "network_auditoriums": 8,
+    "same_day_recovery": true,
+    "automation_restored": true
+  }
+}
