@@ -24,6 +24,8 @@ The outage followed a reported storm-related interruption. The exact cause was n
 
 ## Website integration
 
+[Read the Workshop field note](https://christianwoodlabs.com/projects/cinema-recovery/) · [christianwoodlabs.com](https://christianwoodlabs.com)
+
 [metadata.json](metadata.json) is the machine-readable summary. GitHub is the canonical source. A future site build can read the approved metadata, Markdown, and relative assets from a reviewed commit or tag. Only publication-approved revisions should feed the public site; nothing in this repository deploys a site automatically.
 
 CWL-CASE-001 is a Christian Wood Labs portfolio identifier, not an employer incident number. This independent case study is not sponsored or endorsed by the cinema.
