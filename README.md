@@ -26,6 +26,18 @@ The outage followed a reported storm-related interruption. The exact cause was n
 
 ![Five recovery stages: replace hardware, maintain screenings manually, rejoin the network, recover content and rebuild the playlist, then restore automation](diagrams/network-marquee-workflow.svg)
 
+## Inside the projection booth
+
+![Dolby CP650 above a DSP100 Show Player displaying “Searching for Show Store”](assets/playback-rack.png)
+
+**Playback rack.** The blue display on the DSP100 reads “Searching for Show Store.” The player and the Show Store were separate units. I replaced the DSS100, not the player. The message shows what the player was looking for, not why the server failed.
+
+![Side of the Barco cinema projector with Flat and Scope presets above the input connections](assets/barco-projector.png)
+
+**Barco projector.** The side panel shows the Flat and Scope presets, with the input connections below. The projector stayed in place. I configured the replacement server to work with it.
+
+The [equipment inventory](docs/equipment-inventory.md) explains each component’s role. These photographs show the hardware, not the timing of the recovery.
+
 ## Website integration
 
 [Read the Workshop field note](https://christianwoodlabs.com/projects/cinema-recovery/) · [christianwoodlabs.com](https://christianwoodlabs.com)
