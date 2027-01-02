@@ -12,6 +12,10 @@ When the Dolby DSS100 Show Store serving one auditorium failed before opening, t
 
 The outage followed a reported storm-related interruption. The exact cause was not established. Screening times and outcomes are from my firsthand account; a private photo timestamp independently anchors configuration activity at 4:34 PM local time.
 
+![Dolby DSS100 Show Store front panel, showing the drive bays and status indicators](assets/dss100-front.webp)
+
+*The Show Store held the feature and ran the playlist. This [equipment photo](docs/evidence-register.md) shows the hardware, not the cause of the failure.*
+
 ## Read the case study
 
 - [Incident report](docs/incident-report.md): the failure, recovery decisions, and outcome.

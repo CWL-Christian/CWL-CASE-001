@@ -1,5 +1,9 @@
 # Changelog
 
+## 2027-01-02 · Equipment context
+
+- Added the approved DSS100 front-panel crop and recorded its limits in the evidence register. No changes to the incident account or timeline.
+
 ## 0.1.0 · 2026-12-16
 
 - Prepared the sanitized case study for private review.
